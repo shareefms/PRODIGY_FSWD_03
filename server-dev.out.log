@@ -1,0 +1,6 @@
+
+> local-store-ecommerce-server@1.0.0 start
+> node src/server.js
+
+MONGODB_URI was not set. Using in-memory demo data.
+API running on http://localhost:5000

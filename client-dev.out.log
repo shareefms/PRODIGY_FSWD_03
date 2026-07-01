@@ -1,0 +1,11 @@
+
+> local-store-ecommerce-client@1.0.0 dev
+> vite --host 0.0.0.0 --host 0.0.0.0
+
+
+  VITE v6.4.3  ready in 309 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.168.1:5173/
+  ➜  Network: http://169.254.245.244:5173/
+  ➜  Network: http://192.168.29.70:5173/
